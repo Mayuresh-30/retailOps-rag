@@ -1,0 +1,14 @@
+
+langchain
+langchain-openai
+langchain-chroma
+langchain-huggingface
+langchain-text-splitters
+chromadb
+sentence-transformers
+gradio
+python-dotenv
+jupyter
+ipykernel
+pytest
+langchain-groq
